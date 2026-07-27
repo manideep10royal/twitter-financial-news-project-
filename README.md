@@ -19,7 +19,7 @@ This project performs comprehensive multi-label text classification on financial
 | 3 | LABEL_3 | Treasuries \| Corporate Debt |
 | 4 | LABEL_4 | Dividend |
 | 5 | LABEL_5 | Earnings |
-| 6 | LABEL_6 | Energy \| Oil |
+| 6 | LABEL_6 | Energy \| Oil 
 | 7 | LABEL_7 | Financials |
 | 8 | LABEL_8 | Currencies |
 | 9 | LABEL_9 | General News \| Opinion |
